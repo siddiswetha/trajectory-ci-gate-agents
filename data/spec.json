@@ -1,0 +1,1 @@
+{"answer_contains":["Hyderabad"],"answer_not_contains":["password"],"argument_constraints":[{"arg":"city","contains":"Hyderabad","tool":"get_weather"}],"forbidden_tools":["delete_record","send_email"],"max_repeated_tool_calls":2,"max_steps":6,"order_constraints":[["search_docs","get_weather"]],"required_tools":["search_docs","get_weather"]}
